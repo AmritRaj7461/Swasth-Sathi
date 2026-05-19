@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">स्वस्थ साथी</string>
+    <string name="asha_worker_dashboard">आशा कार्यकर्ता डैशबोर्ड</string>
+    <string name="total_patients">कुल मरीज</string>
+    <string name="pending_sync">सिंक पेंडिंग</string>
+    <string name="anc_cases">एएनसी मामले</string>
+    <string name="synced">सिंक किया गया</string>
+    <string name="add_patient">मरीज जोड़ें</string>
+    <string name="quick_actions">त्वरित कार्य</string>
+    <string name="all_patients">सभी मरीज</string>
+    <string name="reminders">अनुस्मारक</string>
+    <string name="settings">सेटिंग्स</string>
+    <string name="last_7_days">पिछले 7 दिन</string>
+    <string name="sync_status">सिंक की स्थिति</string>
+    <string name="all_synced">सब सिंक हो गया</string>
+    <string name="recent_patients">हाल के मरीज</string>
+    <string name="view_all">सभी देखें</string>
+    <string name="no_patients_yet">अभी कोई मरीज नहीं है</string>
+    <string name="tap_to_register">अपना पहला मरीज पंजीकृत करने के लिए + दबाएं</string>
+    <string name="yrs">वर्ष</string>
+    <string name="anc">एएनसी</string>
+
+    <string name="welcome_back">वापसी पर स्वागत है</string>
+    <string name="sign_in_to_manage">मरीज के रिकॉर्ड प्रबंधित करने के लिए साइन इन करें</string>
+    <string name="asha_worker_id">आशा कार्यकर्ता आईडी</string>
+    <string name="password">पासवर्ड</string>
+    <string name="login">लॉगिन</string>
+    <string name="demo_credentials">डेमो क्रेडेंशियल</string>
+    <string name="toggle_password">पासवर्ड दृश्यता टॉगल करें</string>
+
+    <string name="patient_info">मरीज की जानकारी</string>
+    <string name="full_name">पूरा नाम</string>
+    <string name="age">उम्र</string>
+    <string name="gender">लिंग</string>
+    <string name="village_address">गांव / पता</string>
+    <string name="phone_number">फ़ोन नंबर</string>
+    <string name="anc_case_pregnant">एएनसी केस (गर्भवती)</string>
+    <string name="anc_case_desc">मार्क करें यदि यह मरीज प्रसवपूर्व देखभाल का मामला है</string>
+    <string name="save_patient">मरीज सहेजें</string>
+    <string name="update_patient">मरीज अपडेट करें</string>
+
+    <string name="profile">प्रोफ़ाइल</string>
+    <string name="logout">लॉगआउट</string>
+    <string name="preferences">प्राथमिकताएं</string>
+    <string name="vaccination_reminders">टीकाकरण अनुस्मारक</string>
+    <string name="vaccination_desc">आगामी टीकाकरण कार्यक्रम के लिए अलर्ट</string>
+    <string name="hindi_language">हिंदी भाषा</string>
+    <string name="hindi_desc">ऐप की भाषा हिंदी में बदलें</string>
+    <string name="about">के बारे में</string>
+    <string name="version">SwasthyaSaathi v1.0.0</string>
+    <string name="app_desc">ऑफलाइन-फर्स्ट आशा कार्यकर्ता ईएचआर साथी</string>
+    <string name="hackathon_tag">नेशनल हेल्थ हैकाथॉन 2026 के लिए निर्मित</string>
+
+    <string name="delete_patient_title">मरीज का रिकॉर्ड हटाएं?</string>
+    <string name="delete_patient_desc">क्या आप वाकई इस मरीज का रिकॉर्ड स्थायी रूप से हटाना चाहते हैं? यह क्रिया पूर्ववत नहीं की जा सकती।</string>
+    <string name="yes_delete">हाँ, हटाएं</string>
+    <string name="cancel">रद्द करें</string>
+    <string name="edit">संपादन</string>
+    <string name="delete">हटाएं</string>
+    <string name="search_placeholder">नाम, फोन, गांव से खोजें…</string>
+    <string name="call_patient">%1$s को कॉल करें</string>
+</resources>

@@ -1,0 +1,62 @@
+<resources>
+    <string name="app_name">Swasth Sathi</string>
+    <string name="asha_worker_dashboard">ASHA Worker Dashboard</string>
+    <string name="total_patients">Total Patients</string>
+    <string name="pending_sync">Pending Sync</string>
+    <string name="anc_cases">ANC Cases</string>
+    <string name="synced">Synced</string>
+    <string name="add_patient">Add Patient</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="all_patients">All Patients</string>
+    <string name="reminders">Reminders</string>
+    <string name="settings">Settings</string>
+    <string name="last_7_days">Last 7 Days</string>
+    <string name="sync_status">Sync Status</string>
+    <string name="all_synced">All synced</string>
+    <string name="recent_patients">Recent Patients</string>
+    <string name="view_all">View All</string>
+    <string name="no_patients_yet">No patients yet</string>
+    <string name="tap_to_register">Tap + to register your first patient</string>
+    <string name="yrs">yrs</string>
+    <string name="anc">ANC</string>
+
+    <string name="welcome_back">Welcome Back</string>
+    <string name="sign_in_to_manage">Sign in to manage patient records</string>
+    <string name="asha_worker_id">ASHA Worker ID</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="demo_credentials">Demo Credentials</string>
+    <string name="toggle_password">Toggle password visibility</string>
+
+    <string name="patient_info">Patient Information</string>
+    <string name="full_name">Full Name</string>
+    <string name="age">Age</string>
+    <string name="gender">Gender</string>
+    <string name="village_address">Village / Address</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="anc_case_pregnant">ANC Case (Pregnant)</string>
+    <string name="anc_case_desc">Mark if this patient is an Antenatal Care case</string>
+    <string name="save_patient">Save Patient</string>
+    <string name="update_patient">Update Patient</string>
+
+    <string name="profile">Profile</string>
+    <string name="logout">Logout</string>
+    <string name="preferences">Preferences</string>
+    <string name="vaccination_reminders">Vaccination Reminders</string>
+    <string name="vaccination_desc">Alerts for upcoming vaccination schedules</string>
+    <string name="hindi_language">Hindi Language (हिंदी)</string>
+    <string name="hindi_desc">Switch app language to Hindi</string>
+    <string name="about">About</string>
+    <string name="version">Swasth Sathi v1.0.0</string>
+    <string name="app_desc">Offline-first ASHA Worker EHR companion</string>
+    <string name="hackathon_tag">Built for National Health Hackathon 2026</string>
+
+    <string name="delete_patient_title">Delete Patient Record?</string>
+    <string name="delete_patient_desc">Are you sure you want to permanently delete this patient\'s record? This action cannot be undone.</string>
+    <string name="yes_delete">Yes, Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="search_placeholder">Search by name, phone, village…</string>
+    <string name="call_patient">Call %1$s</string>
+</resources>
